@@ -5,19 +5,6 @@ export default function DesignChooserPage() {
   return (
     <main className="chooser">
       <div className="chooser-inner">
-        <p className="chooser-kicker">GROW MORE · DESIGN PREVIEW</p>
-
-        <h1>
-          Choose a
-          <br />
-          <em>website direction.</em>
-        </h1>
-
-        <p className="chooser-lead">
-          Five looks for the same civil engineering company. Open a site,
-          then use the control in the corner to switch.
-        </p>
-
         <div className="chooser-grid">
           <Link href="/site-one" className="chooser-card">
             <div className="chooser-preview chooser-preview-one">
