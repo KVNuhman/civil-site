@@ -36,7 +36,7 @@ export default function DesignChooserPage() {
           <Link href="/site-two" className="chooser-card">
             <div className="chooser-preview chooser-preview-two">
               <Image
-                src="https://images.unsplash.com/photo-1486325212027-8081e485839e?auto=format&fit=crop&w=1400&q=80"
+                src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80"
                 alt="Site Two preview"
                 fill
                 className="chooser-preview-image"
@@ -90,7 +90,7 @@ export default function DesignChooserPage() {
           <Link href="/site-four" className="chooser-card">
             <div className="chooser-preview chooser-preview-four">
               <Image
-                src="https://images.unsplash.com/photo-1504307651254-35671f543bd9?auto=format&fit=crop&w=1400&q=80"
+                src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1400&q=80"
                 alt="Site Four preview"
                 fill
                 className="chooser-preview-image"
